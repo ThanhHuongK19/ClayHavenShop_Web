@@ -1,0 +1,131 @@
+/* Overlay */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.6);
+    display: none;
+    z-index: 9999;
+    animation: fadeIn 0.3s ease;
+}
+
+/* Cart popup box */
+.cart-popup {
+    background: #fff;
+    width: 400px;
+    max-width: 95%;
+    margin: 100px auto;
+    padding: 20px;
+    border-radius: 8px;
+    position: relative;
+    animation: slideDown 0.4s ease;
+}
+
+/* Close button */
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #333;
+    cursor: pointer;
+}
+
+/* List styling */
+.cart-popup ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.cart-popup li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+.cart-popup img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    margin-right: 10px;
+}
+
+.cart-info {
+    flex-grow: 1;
+    margin-left: 10px;
+}
+
+.cart-info .name {
+    font-weight: bold;
+}
+
+/* Remove button */
+.remove-btn {
+    background: none;
+    border: none;
+    color: red;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* Total and button */
+.cart-total {
+    text-align: right;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.checkout-btn {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.empty {
+    text-align: center;
+    font-style: italic;
+}
+
+/* Animations */
+@keyframes slideDown {
+    from {
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .cart-popup {
+        width: 90%;
+    }
+
+    .cart-popup li {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .cart-popup img {
+        margin-bottom: 10px;
+    }
+}

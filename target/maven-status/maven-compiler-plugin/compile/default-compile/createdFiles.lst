@@ -1,0 +1,14 @@
+model\CartItem.class
+controller\LoginServlet.class
+hihi\clayhavenshopweb\resources\JakartaEE11Resource.class
+database\ConnectionDB.class
+hihi\clayhavenshopweb\JakartaRestConfiguration.class
+controller\ProductsOnPageServlet.class
+model\Product.class
+service\ProductsService.class
+controller\LogoutServlet.class
+controller\RemoveProductServlet.class
+controller\DetailProductServlet.class
+util\CartUtils.class
+controller\CartStatusServlet.class
+controller\HomeServlet.class
